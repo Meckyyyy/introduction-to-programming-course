@@ -17,9 +17,18 @@ Agreed stopping point, if setup or time prevented completion:
 ## At home
 
 Predicted selected labels and sizes at an individual limit of 250 MB, before running:
-
+    H1 — 250 MB
+    H3 — 150 MB
+    H1 — 100 MB
 Observed saved rows, and any explanation of a mismatch:
-
+    H1 250 
+    H3 150
+    H1 100
 Prediction and observed result at 100 MB:
-
-One suggestion I accepted or changed and the example that checked it, or my own check if I used no LLM:
+    H1 100
+1. What selected labels and sizes did you predict at 250 MB, and did the saved report agree?
+    The saved report agrees with m predictions.
+2. What changed at 100 MB? Give one included or excluded record as evidence.
+    The function returned only one label and size, H1 100, as it was the only value no greater than 100MB.
+3. If you used an LLM, what suggestion did you accept or change, and which exact example checked it? If you did not use one, say so and describe one check you made yourself.
+    I used the supplied assess_scene() function instead of repeating its classification logic. I checked that the size limit applies independently to each scene and that repeated H1 labels are preserved.
